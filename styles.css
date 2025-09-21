@@ -1,0 +1,626 @@
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+* {
+  margin: 0;
+}
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    interpolate-size: allow-keywords;
+  }
+}
+body {
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+img, picture, video, canvas, svg {
+  display: block;
+  max-width: 100%;
+}
+input, button, textarea, select {
+  font: inherit;
+}
+p, h1, h2, h3, h4, h5, h6 {
+  overflow-wrap: break-word;
+  color: #FAFAFA;
+}
+p {
+  text-wrap: pretty;
+}
+h1, h2, h3, h4, h5, h6 {
+  text-wrap: balance;
+}
+#root, #__next {
+  isolation: isolate;
+}
+
+a:link,
+a:visited,
+a:hover,
+a:active {
+  text-decoration: none;
+}
+
+
+.container {
+ width: 100%;
+ margin: 0 auto;
+
+
+
+
+}
+
+/* Navigation */
+
+
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 1rem;
+     background-color: #1C1C22;
+     
+}
+
+nav > ul {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    list-style-type: none;
+    
+}
+
+ul li a {
+    color: #FAFAFA;
+    padding: 1rem;
+    display: block;
+    font-size: 1rem;
+}
+
+nav a:hover {
+    background-color: #4C4A5B;
+    border-radius: 5px;
+}
+
+.logo-container {
+    font-size: 55px;
+    color: #FAFAFA;
+    padding: .3rem;
+}
+
+.register-container {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+}
+
+.nav-language-icon {
+    height: calc(24 / 16 * 1rem);
+    width: calc(24 / 16 * 1rem);
+}
+
+.register-btn {
+    background-color: #4C4A5B;
+    padding: .2rem 2rem;
+    color: #FAFAFA;
+    cursor: pointer;
+    font-size: 1rem;
+   
+}
+
+
+#logo {
+    height: auto;
+    width: 7.75rem;
+}
+
+
+ .language {
+    display: none;
+   }
+
+/* Nav Mobile Section */
+
+@media screen and (max-width: 1330px) {
+  .language {
+    display: inline;
+  }
+   
+    nav {
+    position: fixed;
+    top: 0; 
+   right: 0;
+   height: 100svh;
+   width: min(15em, 100%);
+   z-index: 10;
+   border-left: 1px solid #4C4A5B;
+   flex-direction: column;
+   padding-top: 2rem;
+   padding-bottom: 2rem;
+   }
+
+   nav ul {
+    width: 100%;
+    flex-direction: column;
+    gap: 0;
+}
+
+nav a {
+    width:100%;
+    padding: 0;
+    
+}
+
+ul li a {
+   gap: 0;
+   padding: 1rem 0;
+}
+ul  {
+    padding: 1rem 1rem;
+}
+
+}
+
+
+
+/* Hero Section */
+
+.hero-section {
+    height: 100svh;
+    width: 100%;
+    background-image: url("images/hero-bg-image2.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    
+
+
+     display: flex;
+    justify-content: center;
+    align-items: flex-start;
+
+}
+
+.hero-section-content-container {
+    width: clamp(20rem, 40vw, 40rem);
+    display: flex;
+    flex-direction: column;
+    
+    
+}
+
+.hero-btn {
+    padding: 0;
+    margin: 0;
+    border: none;
+    display: flex;
+    justify-content: center;
+    background-color: transparent;
+    cursor: pointer;
+}
+
+/* About Section */ 
+
+.about-section {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    background-image: url("images/about-me-bg.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 10rem 5rem;
+    
+}
+
+.about-me-text-container {
+    width: 30rem;
+    display: flex;
+    flex-direction: column;
+    margin-top: 5rem;
+    color: #FAFAFA;
+}
+
+.about-me-text-container p {
+    font-size: clamp(1rem, 2.5vw, 1.25rem);
+    padding-top: 1rem;
+    line-height: 1.5;
+    width: 80%;
+}
+
+.about-me-text-container h3 {
+    font-size: clamp(2rem, 5vw, 3rem);
+    width: 40%;
+
+}
+
+.about-me-prop  {
+ width: calc(200 / 16 * 1rem);
+ 
+
+    
+}
+
+.about-me-prop-container{
+width: 40%;
+padding-left: 5rem;
+     
+}
+
+/* Card Features Section */
+
+.features-section {
+display: flex;
+    justify-content: center;
+    align-items: stretch;
+    background-color: #1C1C22;
+    padding: 5rem 2rem;
+    
+   
+}
+
+.features-card {
+    display: flex;
+    flex-direction: column;
+    width: 50%;
+    padding: 2rem;
+
+ 
+    
+}
+
+.features-card-title {
+    color: #FAFAFA;
+    font-size: 1.5rem;
+    font-weight: normal;
+    padding-top: 1rem;
+    width: 80%;
+    line-height: 1;
+    
+   
+}
+
+.features-card-description {
+    color: #FAFAFA;
+    font-size: 1rem;
+    padding-top: 1rem;
+    line-height: 1.5;
+    width: 80%;
+   
+}
+
+.features-card-image  {
+    width: 100%;
+}
+
+/* Character Sectioni */
+
+.character-section-container {
+    padding: 5rem 0;
+    background-color: #1C1C22;
+}
+
+.character-section-details {
+    background-image: url("/images/characters/Ellisar/elf-bg-img.png");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding: 0 2rem;
+
+    
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    color: #FAFAFA;
+}
+
+.elf-male-container {
+    display: flex;
+    gap: 5rem;
+    padding: 1rem 0;
+  
+}
+
+.elf-male-container p {
+   text-transform: uppercase;
+}
+
+.character-gender, .character-race {
+    display: flex;;
+    width: 100%;
+    align-items: center;
+    gap: 2rem;
+     font-size: 1.5rem;
+}
+
+.character-info-text {
+width: 25%;
+font-size: 1.1rem;
+
+
+}
+
+.character-image {
+    width: 30%;
+}
+
+.character-name {
+    font-size: clamp(2rem, 5vw, 3rem);
+    
+}
+
+/* Slider CSS */
+
+.character-section-slider {
+width: 100%;
+    padding: 2rem 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+
+    background-color: #1C1C22;
+}
+
+.slider-card {
+    color: #FAFAFA;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+}
+
+
+.slider-race {
+    text-transform: uppercase;
+    font-size: .8rem;
+    padding-top: 1rem;
+}
+
+/* SIGN UP SECTION */
+
+.signup-section {
+
+    background: url("images/signup-section-bg.png")
+    rgba(26,26,26,0.7);
+    
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding: 5rem 2rem;
+   
+    color: #FAFAFA;
+
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.signup-section-button {
+    background: transparent;
+    cursor: pointer;
+}
+
+.signup-section-text {
+    width: 50%;
+    font-size: clamp(1rem, 2.5vw, 1.25rem);
+    line-height: 1.5;
+    padding-right: 5rem;
+    width: 40%;
+    padding-top: 5rem;
+}
+
+.signup-section-h3 {
+    font-size: clamp(2rem, 2vw, 5rem);
+    line-height: 1;
+    font-weight: normal;
+}
+
+.signup-section-p {
+    padding: 2rem 0;
+    font-size: 1.1rem;
+    width: 70%;
+    color: #FAFAFA
+
+}
+
+.signup-section-treasure-image {
+    position: relative;
+}
+
+.signup-section-shield-img {
+    position: absolute;
+    top: 15%;
+    left: -32%;
+    width: 70%;
+}
+.signup-section-watch-img {
+    position: absolute;
+    top: 5%;
+    left: 40%;
+    width: 30%;
+}
+.signup-section-sword-img {
+    position: absolute;
+    top: 5%;
+    left: 40%;
+    width: 90%;
+}
+
+
+/* WEAPON SECTION CONTAINER */
+.weapon-section-container {
+    padding: 5rem 2rem;
+    background-color: #1C1C22;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: #FAFAFA;
+    
+}
+
+.weapon-section-h3 {
+    font-size: clamp(2rem, 5vw, 3rem);
+    line-height: 1;
+    font-weight: normal;
+    padding-bottom: 2rem;
+    font-weight: normal;
+}
+
+.weapon-section-h4 {
+    font-size: clamp(1.5rem, 3vw, 2rem);
+    line-height: 1.5;
+    width: 50%;
+    text-align: center;
+    font-weight: normal;
+}
+
+.weapon-stats-container {
+    display: flex;
+   
+ 
+    width: 100%;
+    padding: 1rem 2rem;
+}
+
+.weapon-stats-data {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+}
+
+.stats {
+    display: flex;
+    align-items: center;
+    gap: 4rem;
+    padding: .5rem 0;
+}
+
+.weapon-stats-img {
+    padding-right: 2rem;
+}
+
+.weapon-section-p  {
+    padding: 2rem 0;
+}
+
+.individual-stats {
+    display: flex;
+    flex-direction: column;
+}
+
+.number {
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+.attack {
+    font-weight: 400;
+    font-size: .8rem;
+    text-transform: uppercase;
+}
+
+/* Referal Section */
+
+
+.invite-section {
+    flex-direction: row-reverse;
+    background-image: url("images/sign-up-bg.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-color: #1C1C22;
+    align-items: flex-end;
+
+    padding-bottom: 0;
+    
+}
+
+.signup-section-text {
+    display: flex;
+    justify-content: flex-start;
+    flex-direction: column;
+    height: 100%;
+    padding-bottom: 10rem;
+}
+
+.signup-section-button {
+    width: fit-content;
+}
+
+/* Top Player Section */
+.top-players-section {
+    width: 100%;
+    background-color: #1C1C22;
+    padding: 5rem 2rem;
+    text-align: center;
+    color: #FAFAFA;
+    background-image: url("images/top-players-bg.png");
+}
+
+.top-players-container {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+    padding: .5rem 0;
+
+}
+
+.top-players-info   {
+    display: flex;
+    gap: .5rem;
+}
+
+.top-players-h3 {
+    padding-bottom: 2rem;
+}
+
+/* Fanart section */
+
+.fanart-section-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.fanart-section-h3 {
+    text-align: center;
+    color: #FAFAFA;
+}
+
+.fanart-section-p  {
+    width: 40%;
+    font-size: 1.1rem;
+    margin: 0 auto;
+    padding-top: 1rem;
+
+}
+
+.slider-controls {
+    display: flex;
+    gap: .2rem;
+}
+
+.slider-control-arrow-left, .slider-control-arrow-right {
+    
+    padding: 0 1rem;
+    cursor: pointer;
+}
+
+.character-section-slider-fanart{
+    gap: 0;
+}
+
+
+
