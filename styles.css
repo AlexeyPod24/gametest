@@ -103,9 +103,15 @@ nav a:hover {
    
 }
 
+/* Hidden due to not having localization */
 .nav-language-icon {
+    display: none;
     height: calc(24 / 16 * 1rem);
     width: calc(24 / 16 * 1rem);
+}
+
+.language {
+    display: none;
 }
 
 .register-btn {
@@ -241,6 +247,7 @@ ul  {
 
 .register-container {
     padding-bottom: 13rem;
+    padding-left: 1rem;
 }
 
 .register-btn {
@@ -276,19 +283,51 @@ ul  {
     width: clamp(20rem, 40vw, 40rem);
     display: flex;
     flex-direction: column;
+    align-items: center;
+    justify-content: center;
     
     
 }
 
 .hero-btn {
-    padding: 0;
-    margin: 0;
-    border: none;
-    display: flex;
-    justify-content: center;
+   
+  padding: .5rem 5rem;
+  font-size: 2rem;
+  width: auto;
     background-color: transparent;
     cursor: pointer;
+    background-image: url("images/register-btn.png");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size:  cover;
 }
+
+
+/* Hero-Mobile version */
+@media screen and (max-width: 560px) {
+
+    .hero-section {
+            background-image: url("images/mobile/mobile-banner.png");
+            background-position: center;
+            background-size: cover;
+            background-repeat: no-repeat;
+    }
+.hero-section-content-container {
+    height: 100svh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding-bottom: 5rem;
+
+}
+
+.hero-btn {
+    padding: .5rem 6rem;
+}
+
+}
+
+
 
 /* About Section */ 
 
@@ -300,7 +339,7 @@ ul  {
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
-    padding: 10rem 5rem;
+    padding: 5rem 5rem 15rem 5rem;
     
 }
 
@@ -308,7 +347,6 @@ ul  {
     width: 30rem;
     display: flex;
     flex-direction: column;
-    margin-top: 5rem;
     color: #FAFAFA;
 }
 
@@ -320,7 +358,7 @@ ul  {
 }
 
 .about-me-text-container h3 {
-    font-size: clamp(2rem, 5vw, 3rem);
+    font-size: clamp(1rem, 5vw, 3rem);
     width: 40%;
 
 }
@@ -338,6 +376,24 @@ padding-left: 5rem;
      
 }
 
+/* About Section Mobile */
+
+@media screen and (max-width: 1300px) {
+.about-section {
+    background-image: url("images/mobile/about-mobile-bg.png");
+    background-size: center;
+    background-position: cover;
+    background-repeat: no-repeat;
+
+}
+
+
+
+}
+
+
+
+
 /* Card Features Section */
 
 .features-section {
@@ -346,6 +402,8 @@ display: flex;
     align-items: stretch;
     background-color: #1C1C22;
     padding: 5rem 2rem;
+ 
+    gap: 2rem;
     
    
 }
@@ -353,19 +411,16 @@ display: flex;
 .features-card {
     display: flex;
     flex-direction: column;
-    width: 50%;
-    padding: 2rem;
+    width: 20rem;
 
- 
-    
 }
 
 .features-card-title {
     color: #FAFAFA;
-    font-size: 1.5rem;
+    font-size: clamp(1rem, 0.9rem + 1vw, 1.5rem);
     font-weight: normal;
     padding-top: 1rem;
-    width: 80%;
+    width: 100%;
     line-height: 1;
     
    
@@ -384,7 +439,24 @@ display: flex;
     width: 100%;
 }
 
-/* Character Sectioni */
+/* Features Section Mobile */
+
+@media screen and (max-width: 650px) {
+
+.features-section {
+    overflow: hidden;
+    padding-left: 5rem;
+}
+
+.features-card {
+
+    min-width: 20rem;
+
+}
+
+}
+
+/* Character Section */
 
 .character-section-container {
     padding: 5rem 0;
@@ -435,12 +507,35 @@ font-size: 1.1rem;
 
 .character-image {
     width: 30%;
+    min-width: 10rem;
 }
 
 .character-name {
     font-size: clamp(2rem, 5vw, 3rem);
     
 }
+
+/* Character Section Mobile */
+
+@media screen and (max-width: 850px) {
+
+    .character-section-details {
+          flex-direction: column;
+    } 
+
+    .character-info-text {
+        width: 60%;
+        font-size: .8rem;
+
+    }
+
+    .gender, .race {
+        font-size: 1rem;
+    }
+
+}
+
+
 
 /* Slider CSS */
 
@@ -453,6 +548,7 @@ width: 100%;
   gap: 1rem;
 
     background-color: #1C1C22;
+    overflow: hidden;
 }
 
 .slider-card {
@@ -480,7 +576,7 @@ width: 100%;
     background-position: center;
     background-repeat: no-repeat;
     background-size: cover;
-    padding: 5rem 2rem;
+    padding: 5rem 5rem;
    
     color: #FAFAFA;
 
@@ -501,6 +597,7 @@ width: 100%;
     padding-right: 5rem;
     width: 40%;
     padding-top: 5rem;
+    padding-bottom: 5rem;
 }
 
 .signup-section-h3 {
@@ -519,6 +616,7 @@ width: 100%;
 
 .signup-section-treasure-image {
     position: relative;
+    
 }
 
 .signup-section-shield-img {
@@ -540,6 +638,55 @@ width: 100%;
     width: 90%;
 }
 
+
+/* Sign up section mobile */
+
+@media screen and (max-width: 1000px) {
+    
+    .signup-section {
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .signup-section-text {
+        display: flex;   
+        width: 100%;
+    font-size: clamp(.5rem, 2.5vw, 1.25rem);
+    line-height: 1.5;
+    width: 100%;
+    padding-top: 5rem;
+    padding-bottom: 2rem;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    flex-direction: column;
+    padding-right: 0;
+    } 
+
+    .signup-section-p {
+        width: 100%;
+    }
+
+  
+}
+
+@media screen and (max-width: 650px) {
+    .signup-section-sword-img {
+            position: absolute;
+    top: 16%;
+    left: 52%;
+    width: 70%;
+    }
+}
+
+
+
+@media screen and (max-width: 550px) {
+    .signup-section {
+        padding: 2rem 2rem;
+    }
+}
 
 /* WEAPON SECTION CONTAINER */
 .weapon-section-container {
@@ -574,7 +721,7 @@ width: 100%;
    
  
     width: 100%;
-    padding: 1rem 2rem;
+    padding: 1rem 0;
 }
 
 .weapon-stats-data {
@@ -615,6 +762,40 @@ width: 100%;
     text-transform: uppercase;
 }
 
+/* Weapons Section Mobile */
+
+@media screen and (max-width: 650px) {
+
+.weapon-section-h3 {
+    display: none;
+    
+}
+
+.weapon-stats-container {
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.weapon-stats-img {
+    padding-right: 0;
+    min-width: 90%;
+}
+
+.weapon-section-blade-img {
+    width: 100%;
+}
+
+.weapon-icon-one {
+    min-width: 2rem;
+}
+
+.slider-image {
+    min-width: 8rem;
+}
+
+}
+
 /* Referal Section */
 
 
@@ -631,17 +812,24 @@ width: 100%;
     
 }
 
-.signup-section-text {
-    display: flex;
-    justify-content: flex-start;
-    flex-direction: column;
-    height: 100%;
-    padding-bottom: 10rem;
+.signup-section-button {
+     background-image: url("images/register-btn.png");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size:  cover;
+    font-size: 2rem;
+    padding: 1rem 3rem;
 }
 
-.signup-section-button {
-    width: fit-content;
+/* Referal Section Mobile */
+
+@media screen and (max-width: 750px) {
+.invite-section {
+    flex-direction: column;
 }
+}
+
+
 
 /* Top Player Section */
 .top-players-section {
@@ -711,3 +899,24 @@ width: 100%;
 
 
 
+/* Fan Art Section Mobile */ 
+
+@media screen and (max-width: 800px) {
+.fanart-section-p {
+    width: 70%;
+    
+}
+.slider-image {
+    min-width: 100%;
+}
+
+}
+@media screen and (max-width: 500px) {
+.fanart-section-p {
+    display: none;
+}
+
+.slider-controls {
+    display: none;
+}
+}
